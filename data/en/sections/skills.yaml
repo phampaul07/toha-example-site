@@ -92,5 +92,5 @@ skills:
 
 - name: Visual Studio Code
   logo: /images/sections/skills/vscode.webp
-  summary: "Utilized as the primary Integrated Development Environment (IDE) for Python and C/C++ script development, version control integration, and embedded hardware flashing."
+  summary: "Utilized as the primary Integrated Development Environment (IDE) for Python and Arduino script development, version control integration, and embedded hardware flashing."
   categories: ["Tools"]

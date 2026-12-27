@@ -1,73 +1,34 @@
 # section information
 section:
-  name: Experiences
+  name: Experience
   id: experiences
-  enable: false
-  weight: 3
+  enable: true
+  weight: 2
   showOnNavbar: true
-  # Can optionally hide the title in sections
-  # hideTitle: true 
 
 # Your experiences
 experiences:
 - company:
-    name: Example Co.
-    url: "https://www.example.com"
-    location: Dhaka Branch
-    logo: /images/sections/experiences/company1.jpg
-    # Can optionally show a different logo for dark theme
-    # darkLogo: /images/sections/experiences/company1.jpg
-    # company overview
-    overview: Example Co. is a widely recognized company for cloud-native development. It builds tools for Kubernetes.
+    name: WashU Robotics
+    location: St. Louis, MO
+    overview: Electrical sub-team for an autonomous robot that delivers food orders to students.
   positions:
-  - designation: Senior Software Engineer
-    start: Nov 2019
-    # don't provide end date if you are currently working there. It will be replaced by "Present"
-    # end: Dec 2020
-    # give some points about what was your responsibilities at the company.
+  - designation: Electrical Team Member, Delivery
+    start: Fall 2026
+    # no end date, so it shows "Present"
     responsibilities:
-    - Design and develop XYZ tool for ABC task
-    - Design, develop and manage disaster recovery tool [Xtool](https://www.example.com) that backup Kubernetes volumes, databases, and cluster's resource definition.
-    - Lead backend team.
-
-  - designation: Junior Software Engineer
-    start: Nov 2017
-    end: Oct 2019
-    responsibilities:
-    - Implement and test xyz feature for abc tool.
-    - Support client for abc tool.
-    - Learn k,d,w technology for xyz.
+    - Designed a 2-layer, 2 oz KiCad power board fusing a 24V battery into four 20A ODrive S1 motor branches and a 5V logic rail, with split power/logic grounds joined at a single star point and stitching vias to keep motor noise off CAN/UART.
+    - Designed, crimped, and wired a vibration-proof 22.2V LiPo battery power distribution system for a 40-lb delivery robot, isolating 24V drive, 7.4V servo, and 5V/10A compute rails behind a 40A fuse, XT90-S anti-spark circuit, and marine-grade bus bars.
+    - Engineered a serial protocol between a Raspberry Pi and Arduino motor controller, translating quadrature-encoder pulses into real-time RPM telemetry and velocity/position data for robotic odometry.
+    - Integrated a RealSense 435i depth camera, RPLidar, and ZED-F9P RTK GPS module onto a Raspberry Pi 5 compute stack to support autonomous navigation.
 
 - company:
-    name: PreExample Co.
-    url: "https://www.example.com"
-    location: Nowhere
-    logo: /images/sections/experiences/company2.jpg
-    # Can optionally show a different logo for dark theme
-    # darkLogo: /images/sections/experiences/company2.jpg
-    overview: PreExample Co. is a gateway company to enter into Example co. So, nothing special here.
+    name: WashU Rocketry Team
+    location: St. Louis, MO
+    overview: Electrical work on the airbrakes system, which adjusts the rocket's drag to control its peak altitude.
   positions:
-  - designation: Software Engineer
-    start: March 2016
-    end: May 2017
+  - designation: Electrical Team Member, Airbrakes
+    start: Fall 2026
     responsibilities:
-    - Write lots of example codes.
-    - Read lots of examples.
-    - See lots of example videos.
-
-- company:
-    name: Intern Counting Company (ICC).
-    url: "https://www.example.com"
-    location: Intern Land
-    logo: /images/sections/experiences/company3.jpg
-    # Can optionally show a different logo for dark theme
-    # darkLogo: /images/sections/experiences/company3.jpg
-    overview: Intern counting Company (ICC) is responsible for counting worldwide intern Engineers.
-  positions:
-  - designation: Intern
-    start: Jun 2015
-    end: Jan 2016
-    responsibilities:
-    - Count lost of interns.
-    - Count more interns.
-    - Count me as an intern.
+    - Designed and tested the Airbrakes Compute Element (ACE), a custom PCB integrating an RP2040 microcontroller with a 9-DOF IMU and barometric altimeter; selected components and built the BOM, then brought up the board with continuity/short checks, multimeter rail verification, oscilloscope signal checks, and I2C/SPI sensor validation, debugging and fixing board-level issues.
+    - Implemented a 6-DOF apogee prediction algorithm using 4th-order Runge-Kutta integration at 1Hz, feeding a PID controller that actuates a 4-paddle airbrake mechanism to hold apogee within a 4,000-6,000 ft target range.
