@@ -67,8 +67,18 @@
 
 <style>
   
+/* the wrapper is light by default and shows through at the edges */
+.section-holder:has(> .featured-projects-section) {
+  background: #000000 !important;
+}
+
 .featured-projects-section {
   position: relative;
+  margin-top: -1px;
+  /* black edges stop the red from showing as a hairline */
+  border-top: 2px solid #000000;
+  border-bottom: 2px solid #000000;
+  background-clip: padding-box;
   padding: 4.75rem 0 5rem;
   width: 100vw;
   margin-left: calc(50% - 50vw);
@@ -92,16 +102,16 @@
 }
 
 .featured-projects-section::before {
-  top: 0;
+  top: -1px;
   background: linear-gradient(
     to bottom,
-    rgba(0, 0, 0, 0.519),
+    rgba(0, 0, 0, 0.995),
     rgba(0, 0, 0, 0)
   );
 }
 
 .featured-projects-section::after {
-  bottom: 0;
+  bottom: -1px;
   background: linear-gradient(
     to top,
     rgba(0, 0, 0, 0.995),

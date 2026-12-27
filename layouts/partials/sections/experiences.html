@@ -35,8 +35,22 @@
 
 <style>
   .experiences-section {
-    background: #ffffff !important;
+    background:
+      linear-gradient(to bottom, #ffffff, rgba(255, 255, 255, 0)) top / 100% 160px no-repeat,
+      linear-gradient(
+        to top,
+        rgba(0, 0, 0, 1) 0%,
+        rgba(0, 0, 0, 0.74) 19%,
+        rgba(0, 0, 0, 0.54) 34%,
+        rgba(0, 0, 0, 0.38) 47%,
+        rgba(0, 0, 0, 0.19) 65%,
+        rgba(0, 0, 0, 0.05) 84%,
+        rgba(0, 0, 0, 0) 100%
+      ) bottom / 100% 110px no-repeat,
+      #e4e4e7 !important;
+    overflow: hidden;
     padding-top: 4.5rem;
+    padding-bottom: 9rem !important;
     width: 100vw;
     margin-left: calc(50% - 50vw);
     margin-right: calc(50% - 50vw);
@@ -45,6 +59,11 @@
   .experiences-section h1,
   .experiences-section h5 {
     color: #000000 !important;
+  }
+
+  .experiences-section .text-muted,
+  .experiences-section .text-heading {
+    color: #4b4b52 !important;
   }
 
   .experiences-section .timeline {
