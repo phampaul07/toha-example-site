@@ -9,26 +9,27 @@ section:
 # Your experiences
 experiences:
 - company:
-    name: WashU Robotics
-    location: St. Louis, MO
-    overview: Electrical sub-team for an autonomous robot that delivers food orders to students.
-  positions:
-  - designation: Electrical Team Member, Delivery
-    start: Fall 2026
-    # no end date, so it shows "Present"
-    responsibilities:
-    - Designed a 2-layer, 2 oz KiCad power board fusing a 24V battery into four 20A ODrive S1 motor branches and a 5V logic rail, with split power/logic grounds joined at a single star point and stitching vias to keep motor noise off CAN/UART.
-    - Designed, crimped, and wired a vibration-proof 22.2V LiPo battery power distribution system for a 40-lb delivery robot, isolating 24V drive, 7.4V servo, and 5V/10A compute rails behind a 40A fuse, XT90-S anti-spark circuit, and marine-grade bus bars.
-    - Engineered a serial protocol between a Raspberry Pi and Arduino motor controller, translating quadrature-encoder pulses into real-time RPM telemetry and velocity/position data for robotic odometry.
-    - Integrated a RealSense 435i depth camera, RPLidar, and ZED-F9P RTK GPS module onto a Raspberry Pi 5 compute stack to support autonomous navigation.
-
-- company:
     name: WashU Rocketry Team
     location: St. Louis, MO
     overview: Electrical work on the airbrakes system, which adjusts the rocket's drag to control its peak altitude.
   positions:
   - designation: Electrical Team Member, Airbrakes
     start: Fall 2026
+    # no end date, so it shows "Present"
     responsibilities:
-    - Designed and tested the Airbrakes Compute Element (ACE), a custom PCB integrating an RP2040 microcontroller with a 9-DOF IMU and barometric altimeter; selected components and built the BOM, then brought up the board with continuity/short checks, multimeter rail verification, oscilloscope signal checks, and I2C/SPI sensor validation, debugging and fixing board-level issues.
-    - Implemented a 6-DOF apogee prediction algorithm using 4th-order Runge-Kutta integration at 1Hz, feeding a PID controller that actuates a 4-paddle airbrake mechanism to hold apogee within a 4,000-6,000 ft target range.
+    - Designed and tested the Airbrakes Compute Element (ACE), a custom RP2040 PCB with a 9-DOF IMU and barometric altimeter; selected components and built the BOM.
+    - Brought up and debugged the board using a multimeter, oscilloscope, and I2C/SPI sensor checks.
+    - Implemented a 6-DOF apogee prediction algorithm (4th-order Runge-Kutta) feeding a PID controller that drives a 4-paddle airbrake to hold apogee within a 4,000-6,000 ft target range.
+
+- company:
+    name: WashU Robotics
+    location: St. Louis, MO
+    overview: Electrical sub-team for an autonomous robot that delivers food orders to students.
+  positions:
+  - designation: Electrical Team Member, Delivery
+    start: Fall 2026
+    responsibilities:
+    - Designed a 2-layer, 2 oz KiCad power board that fuses a 24V battery into four 20A motor branches and a 5V logic rail.
+    - Designed, crimped, and wired the LiPo power system for a 40-lb delivery robot, with a 40A fuse and anti-spark circuit.
+    - Built a serial link between a Raspberry Pi and Arduino that turns encoder pulses into real-time speed and position data.
+    - Integrated a depth camera, lidar, and RTK GPS with a Raspberry Pi 5 to support autonomous navigation.
